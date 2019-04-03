@@ -47,8 +47,8 @@ Following are the operations performed in a linked list:
 * Remove the cycle
 * Remove duplicate element from a **sorted **linked list
 * Remove duplicate element from an **unsorted** linked list
-* Swap data of given two nodes in a linked list (Swap **data)
-* Swap data of given two nodes in a linked list (Swap **nodes)
+* Swap data of given two nodes in a linked list (Swap **data**)
+* Swap data of given two nodes in a linked list (Swap **nodes**)
 * Pairwise swap of linked list elements
 * Move the last node as the front of the node
 * Find if a linked list is palindrome
