@@ -1,1 +1,1 @@
-_Data Structure and Algorithm wiki_
+_&copy; Somnath Musib_
