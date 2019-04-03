@@ -45,7 +45,7 @@ Following are the operations performed in a linked list:
 * Find the length of the cycle
 * Find the start of the cycle
 * Remove the cycle
-* Remove duplicate element from a **sorted **linked list
+* Remove duplicate element from a **sorted** linked list
 * Remove duplicate element from an **unsorted** linked list
 * Swap data of given two nodes in a linked list (Swap **data**)
 * Swap data of given two nodes in a linked list (Swap **nodes**)
