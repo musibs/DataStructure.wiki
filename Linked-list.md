@@ -8,7 +8,7 @@ A linked list is a linear data structure where items are stored in an item known
 2. Circular Linked list
 3. Double linked list
 
-### Operations on a liked list:
+### Operations on a linked list:
 
 Following are the operations performed in a linked list:
 
