@@ -2,7 +2,7 @@
 This section discusses linked list
 
 ## Linked List
-A linked list is a linear data structure where items are stored in an item knows as **_Node_**. A node consists of data and pointer(s) to other nodes. Based on the chaining type, linked list is classified to following categories:
+A linked list is a linear data structure where items are stored in an item known as **_Node_**. A node consists of data and pointer(s) to other nodes. Based on the chaining type, linked list is classified to following categories:
 
 1. Single Linked list
 2. Circular Linked list
